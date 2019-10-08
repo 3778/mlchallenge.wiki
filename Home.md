@@ -1,6 +1,12 @@
 This is the public challenge for the [Machine Learning Specialist and Data Scientist
 ](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) positions at [3778 Healthcare](www.3778.care).
 
+## Table of Contents
+1. [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset)
+2. [Rules](https://github.com/3778/ml-challenge/wiki/Rules)
+3. [How to evaluate your model](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model)
+4. [How to request an evaluation by 3778](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778)
+
 ## Instructions
 
 1. [Generate a **private** personal repository using this template](https://github.com/3778/ml-challenge/generate).
