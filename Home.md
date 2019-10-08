@@ -1,11 +1,8 @@
 This is the public challenge for the [Machine Learning Specialist and Data Scientist
 ](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) positions at [3778 Healthcare](www.3778.care).
 
-## Table of Contents
-1. [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset)
-2. [Rules](https://github.com/3778/ml-challenge/wiki/Rules)
-3. [How to evaluate your model](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model)
-4. [How to request an evaluation by 3778](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778)
+## Challenge Description
+**TO BE WRITTEN**
 
 ## Instructions
 
@@ -17,3 +14,9 @@ This is the public challenge for the [Machine Learning Specialist and Data Scien
 Make sure you followed [the rules](https://github.com/3778/ml-challenge/wiki/3.-Rules), otherwise you will be ignored.
 
 Remember, this is an iterative process. Refer to [the diagram](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) for more information.
+
+## Table of Contents
+1. [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset)
+2. [Rules](https://github.com/3778/ml-challenge/wiki/Rules)
+3. [How to evaluate your model](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model)
+4. [How to request an evaluation by 3778](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778)
