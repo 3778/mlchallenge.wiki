@@ -1,1 +1,1 @@
-Contact us at `join-us@3778.care`
+We are in beta, contact us at `join-us@3778.care`
