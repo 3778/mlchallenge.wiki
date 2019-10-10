@@ -1,15 +1,24 @@
 This is the public challenge for the [Machine Learning Specialist and Data Scientist
 ](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) positions at [3778 Healthcare](www.3778.care).
 
-## Challenge Description
-**TO BE WRITTEN**
-
 ## Instructions
 
 1. [Generate a **private** personal repository using this template](https://github.com/3778/ml-challenge/generate).
-2. [Train your model and evaluate it with the supplied function](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model);
-3. Use `README.md` to summarize your results;
-4. [Request an evaluation](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778).
+2. [Download hnp_stats_csv.zip](https://databank.worldbank.org/data/download/hnp_stats_csv.zip), extract it into `data/`. The final directory should look like this:
+
+```
+data
+├── HNP_StatsCountry.csv
+├── HNP_StatsCountry-Series.csv
+├── HNP_StatsData.csv
+├── HNP_StatsFootNote.csv
+├── HNP_StatsSeries.csv
+└── HNP_StatsSeries-Time.csv
+```
+3. Run `python challenge/_internal/make_data.py` to create `data/data.csv` and `data/evaluate.csv`
+4. [Train your model and evaluate it with the supplied function](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model);
+5. Use `README.md` to summarize your results;
+6. [Request an evaluation](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778).
 
 Make sure you followed [the rules](https://github.com/3778/ml-challenge/wiki/Rules), otherwise you will be ignored.
 
