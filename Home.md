@@ -26,6 +26,8 @@ Make sure you followed [the rules](https://github.com/3778/ml-challenge/wiki/Rul
 
 Remember, this is an iterative process. Refer to [the diagram](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) for more information.
 
+Feel free to [create an issue](https://github.com/3778/ml-challenge/issues/new) regarding questions and suggestions.
+
 ## Table of Contents
 1. [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset)
 2. [Rules](https://github.com/3778/ml-challenge/wiki/Rules)
