@@ -1,4 +1,4 @@
-The dataset is derived from the [Health Nutrition And Population Statistics](https://datacatalog.worldbank.org/dataset/health-nutrition-and-population-statistics) database provided by The World Bank. 
+The dataset is derived from the [HealthStats, World Bank Group](https://datacatalog.worldbank.org/dataset/health-nutrition-and-population-statistics) database provided by The World Bank. 
 
 To generate `data.csv` and `test.csv` you must run `python challenge/_internal/make_data.py`.
 
