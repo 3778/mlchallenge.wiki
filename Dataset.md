@@ -2,4 +2,4 @@ The dataset is derived from the [HealthStats, World Bank Group](https://datacata
 
 To generate `data.csv` and `test.csv` you must run `python -m challenge._internal.make_data`.
 
-There is also a [Kaggle Dataset](https://www.kaggle.com/theworldbank/world-bank-health-population) with a few [Kernels](https://www.kaggle.com/theworldbank/world-bank-health-population/kernels) that can help you get started.
+There is also a Kaggle Dataset with a few [Kernels](https://www.kaggle.com/theworldbank/world-bank-health-population/kernels) that can help you get started.
