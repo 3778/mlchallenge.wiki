@@ -1,7 +1,7 @@
 This is the public challenge for the [Machine Learning Specialist and Data Scientist
 ](https://research.3778.care/join-us/#machine-learning-specialist-and-data-scientist) positions at [3778 Healthcare](www.3778.care).
 
-The dataset used for this challenge consists of time-series data on economic and health indicators of multiple countries. The object is to predict the values for 2013, 2014 and 2015 using previous years as well as 2016 and 2017. For more information regarding the dataset please see [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset).
+The dataset used for this challenge consists of time-series data on economic and health indicators of multiple countries. The objective is to predict the values for 2013, 2014 and 2015 using previous years as well as 2016 and 2017. For more information regarding the dataset please see [Dataset](https://github.com/3778/ml-challenge/wiki/Dataset).
 
 ## Instructions
 
