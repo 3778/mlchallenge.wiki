@@ -19,7 +19,7 @@ data
 ```
 3. Install dependencies and run `python -m challenge._internal.make_data` to create files `data/{data,test,answers}.csv`.
 4. [Train your model and evaluate it with the supplied function](https://github.com/3778/ml-challenge/wiki/How-to-evaluate-your-model);
-5. Use `README.md` to summarize your results;
+5. Use `README.md` to summarize your results (see [Request an evaluation](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778) for more details).
 6. [Request an evaluation](https://github.com/3778/ml-challenge/wiki/How-to-request-an-evaluation-by-3778).
 
 Make sure you followed [the rules](https://github.com/3778/ml-challenge/wiki/Rules), otherwise you will be ignored.
