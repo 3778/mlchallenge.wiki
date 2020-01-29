@@ -6,7 +6,7 @@ The dataset used for this challenge consists of time-series data on economic and
 ## Instructions
 
 1. [Generate a **private** personal repository using this template](https://github.com/3778/ml-challenge/generate).
-2. [Download hnp_stats_csv.zip](https://drive.google.com/file/d/1QcuOQPNtfYO8H0oWmrQDtGteR1Hr5DiN), extract it into `data/`. The final directory should look like this:
+2. [Download hnp_stats_csv.zip](https://drive.google.com/a/3778.care/uc?authuser=0&id=1QcuOQPNtfYO8H0oWmrQDtGteR1Hr5DiN&export=download), extract it into `data/`. The final directory should look like this:
 
 ```
 data
